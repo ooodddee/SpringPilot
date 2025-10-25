@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="300" viewBox="0 0 800 300">
+  <rect width="800" height="300" fill="#0ea5a4" rx="8"/>
+  <g font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" fill="#ffffff">
+    <text x="40" y="70" font-size="28" font-weight="700">SpringPilot — Demo Screenshot</text>
+    <text x="40" y="110" font-size="16">Front-end: React + Vite</text>
+    <text x="40" y="135" font-size="16">Back-end: Spring Boot (Customer CRUD)</text>
+    <rect x="40" y="160" width="320" height="110" fill="#ffffff" rx="6"/>
+    <text x="60" y="190" fill="#0ea5a4" font-size="14">[ UI Preview ]</text>
+    <text x="400" y="190" font-size="12">Visit: http://localhost:3000</text>
+  </g>
+</svg>
